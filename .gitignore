@@ -1,0 +1,11 @@
+build/
+Release/
+*.app/
+*.zip
+*.dmg
+*.log
+status.txt
+.DS_Store
+*.xcuserstate
+xcuserdata/
+AppIcon.iconset/
